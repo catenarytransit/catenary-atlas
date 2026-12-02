@@ -7,7 +7,7 @@
       "urls": {
         "static_current": "https://emory.tripshot.com/v1/gtfs.zip",
         "static_historic": [
-					"https://api.transloc.com/gtfs/emory.zip",
+          "https://api.transloc.com/gtfs/emory.zip",
           "http://documents.atlantaregional.com/transitdata/gtfs_CCTMA.zip"
         ]
       },
@@ -20,11 +20,11 @@
             "twitter_general": "TPSInTouch",
             "wikidata_id": "Q7723378"
           },
-					"associated_feeds": [
-						{
-							"onestop_id": "f-dnh01-cliffshuttles~emoryuniversity~rt"
-						}
-					]
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-dnh01-cliffshuttles~emoryuniversity~rt"
+            }
+          ]
         }
       ]
     },
