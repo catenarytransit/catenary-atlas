@@ -23,6 +23,9 @@
     },
     {
       "id": "f-lagunabeachtransit",
+      "supersedes_ids": [
+        "f-9muq-lagunabeach~ca~us"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://lagunabeach.tripshot.com/v1/gtfs.zip"
@@ -30,17 +33,28 @@
       "operators": [
         {
           "onestop_id": "o-lagunabeachtransit",
+          "supersedes_ids": [
+            "o-9muq-lagunabeachtransit"
+          ],
           "name": "City of Laguna Beach",
+          "website": "https://www.visitlagunabeach.com/plan/transportation/trolley/",
           "associated_feeds": [
             {
               "feed_onestop_id": "f-lagunabeachtransit~rt"
             }
-          ]
+          ],
+          "tags": {
+            "twitter_general": "lagunabeachgov",
+            "us_ntd_id": "90119"
+          }
         }
       ]
     },
     {
       "id": "f-lagunabeachtransit~rt",
+      "supersedes_ids": [
+        "f-9muq-lagunabeach~ca~us~rt"
+      ],
       "spec": "gtfs-rt",
       "urls": {
         "realtime_vehicle_positions": "https://lagunabeach.tripshot.com/v1/gtfs/realtime/",
