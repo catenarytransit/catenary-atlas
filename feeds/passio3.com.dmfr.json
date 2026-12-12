@@ -1970,33 +1970,6 @@
       }
     },
     {
-      "id": "f-university~of~chicago",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://passio3.com/chicago/passioTransit/gtfs/google_transit.zip"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-university~of~chicago",
-          "name": "University of Chicago",
-          "associated_feeds": [
-            {
-              "feed_onestop_id": "f-university~of~chicago~rt"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-university~of~chicago~rt",
-      "spec": "gtfs-rt",
-      "urls": {
-        "realtime_vehicle_positions": "https://passio3.com/chicago/passioTransit/gtfs/realtime/vehiclePositions",
-        "realtime_trip_updates": "https://passio3.com/chicago/passioTransit/gtfs/realtime/tripUpdates",
-        "realtime_alerts": "https://passio3.com/chicago/passioTransit/gtfs/realtime/serviceAlerts"
-      }
-    },
-    {
       "id": "f-university~of~connecticut",
       "spec": "gtfs",
       "urls": {

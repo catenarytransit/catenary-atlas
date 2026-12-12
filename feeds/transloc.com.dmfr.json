@@ -212,19 +212,6 @@
       ]
     },
     {
-      "id": "f-aries300erandolph",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://Aries300ERandolph.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-aries300erandolph",
-          "name": "300 E Randolph"
-        }
-      ]
-    },
-    {
       "id": "f-asml~ct~us",
       "spec": "gtfs",
       "urls": {
