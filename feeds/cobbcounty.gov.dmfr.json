@@ -32,9 +32,9 @@
       "id": "f-dn5b-cobbavl~rt",
       "spec": "gtfs-rt",
       "urls": {
-        "realtime_trip_updates": "https://cobb.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate&Debug=True",
-        "realtime_vehicle_positions": "https://cobb.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition&Debug=True",
-        "realtime_alerts": "https://cobb.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert&Debug=True"
+        "realtime_trip_updates": "https://cobb.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
+        "realtime_vehicle_positions": "https://cobb.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition",
+        "realtime_alerts": "https://cobb.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert"
       }
     }
   ]
