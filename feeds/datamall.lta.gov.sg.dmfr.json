@@ -26,10 +26,10 @@
           "associated_feeds": [
             {
               "gtfs_agency_id": "LTA",
-              "onestop_feed_id": "f-w21z-lta~trains"
+              "feed_onestop_id": "f-w21z-lta~trains"
             },
             {
-              "onestop_feed_id": "f-w21z-lta~trains~rt"
+              "feed_onestop_id": "f-w21z-lta~trains~rt"
             }
           ]
         }
