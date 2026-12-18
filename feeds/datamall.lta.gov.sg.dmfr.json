@@ -13,13 +13,7 @@
       "id": "f-w21z-lta~trains",
       "spec": "gtfs",
       "urls": {
-        "static_current": "https://datamall2.mytransport.sg/ltaodataservice/GTFSScheduleTrain",
-        "static_historic": [
-          "http://jonpetersen.co.uk/sggtfs/gtfs_feed.zip"
-        ]
-      },
-      "tags": {
-        "unofficial": "true"
+        "static_current": "https://datamall2.mytransport.sg/ltaodataservice/GTFSScheduleTrain"
       },
     }
   ],
