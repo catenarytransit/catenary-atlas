@@ -5,56 +5,56 @@
             "id": "f-Linz~Österreich",
             "spec": "gtfs",
             "urls": {
-                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/69/2026/file"
+                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/69/2027/file"
             }
         },
         {
             "id": "f-Vorarlberg~Österreich",
             "spec": "gtfs",
             "urls": {
-                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/58/2026/file"
+                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/58/2027/file"
             }
         },
         {
             "id": "f-Tyrol~Österreich",
             "spec": "gtfs",
             "urls": {
-                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/57/2026/file"
+                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/57/2027/file"
             }
         },
         {
             "id": "f-Oberösterreich~Österreich",
             "spec": "gtfs",
             "urls": {
-                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/56/2026/file"
+                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/56/2027/file"
             }
         },
         {
             "id": "f-Carinthia~Österreich",
             "spec": "gtfs",
             "urls": {
-                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/55/2026/file"
+                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/55/2027/file"
             }
         },
         {
             "id": "f-Salzburg~Österreich",
             "spec": "gtfs",
             "urls": {
-                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/54/2026/file"
+                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/54/2027/file"
             }
         },
         {
             "id": "f-Styria~Österreich",
             "spec": "gtfs",
             "urls": {
-                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/53/2026/file"
+                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/53/2027/file"
             }
         },
         {
             "id": "f-Ostösterreich~Österreich",
             "spec": "gtfs",
             "urls": {
-                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/52/2026/file"
+                "static_current": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/52/2027/file"
             }
         }
     ]
