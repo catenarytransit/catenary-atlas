@@ -23,9 +23,21 @@
           "website": "https://www.cp.pt/",
           "tags": {
             "wikidata_id": "Q81123"
-          }
+          },
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-eyc-cp~rt"
+            }
+          ]
         }
       ]
+    },
+    {
+      "id": "f-eyc-cp~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_trip_updates": "https://rt.gtfs.baguette.pirnet.si/gtfs-rt/cp/trip_updates.pb"
+      }
     }
   ]
 }
