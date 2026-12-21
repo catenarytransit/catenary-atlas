@@ -1,0 +1,24 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-czptt",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://motis.obehy.cz/get-feeds/cz-czptt-gtfs.zip"
+      },
+      "license": {
+        "spdx_identifier": "CC0-1.0"
+      }
+    },
+    {
+      "id": "f-czptt~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_trip_updates": "https://motis.obehy.cz/get-feeds/cz-czptt-gtfs-rt.pb",
+        "realtime_vehicle_positions": "https://motis.obehy.cz/get-feeds/cz-czptt-gtfs-rt.pb",
+        "realtime_alerts": "https://motis.obehy.cz/get-feeds/cz-czptt-gtfs-rt.pb"
+      }
+    }
+  ]
+}
