@@ -5,7 +5,7 @@
       "id": "f-ktmb",
       "spec": "gtfs",
       "urls": {
-        "static_current": "https://api.data.gov.my/gtfs-static/ktmb"
+        "static_current": "https://github.com/catenarytransit/pfaedled-gtfs-actions/releases/download/latest/ktmb_pfaedle.zip"
       },
       "license": {
         "spdx_identifier": "CC-BY-4.0",

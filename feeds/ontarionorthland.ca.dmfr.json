@@ -5,7 +5,7 @@
       "id": "f-ontario~northland~ca",
       "spec": "gtfs",
       "urls": {
-        "static_current": "https://ontarionorthland.tmix.se/gtfs/gtfs.zip"
+        "static_current": "https://github.com/catenarytransit/pfaedled-gtfs-actions/releases/download/latest/ontario_northland_pfaedle.zip"
       },
       "operators": [
         {

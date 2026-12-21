@@ -5,7 +5,7 @@
       "id": "f-orleans~express~ca",
       "spec": "gtfs",
       "urls": {
-        "static_current": "https://gtfs.keolis.ca/gtfs.zip"
+        "static_current": "https://github.com/catenarytransit/pfaedled-gtfs-actions/releases/download/latest/orleans_express_pfaedle.zip"
       },
       "operators": [
         {

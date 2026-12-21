@@ -5,7 +5,7 @@
       "id": "f-flixbus~us",
       "spec": "gtfs",
       "urls": {
-        "static_current": "http://gtfs.gis.flix.tech/gtfs_generic_us.zip"
+        "static_current": "https://github.com/catenarytransit/pfaedled-gtfs-actions/releases/download/latest/flixbus_us_pfaedle.zip"
       }
     },
     {
