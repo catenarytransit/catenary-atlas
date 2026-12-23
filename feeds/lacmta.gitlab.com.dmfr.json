@@ -34,13 +34,6 @@
         "feed_id": "us_ca_lacmta_rail",
         "gtfs_data_exchange": "la-metro"
       }
-    },
-    {
-      "id": "f-catalina~express",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://github.com/catenarytransit/catalina-express-schedule/releases/download/latest/catalina_express.zip"
-      }
     }
   ],
   "operators": [

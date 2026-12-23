@@ -1,0 +1,12 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-catalina~express",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://github.com/catenarytransit/catalina-express-schedule/releases/download/latest/catalina_express.zip"
+      }
+    }
+  ]
+}
