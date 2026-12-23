@@ -34,13 +34,6 @@
         "feed_id": "us_ca_lacmta_rail",
         "gtfs_data_exchange": "la-metro"
       }
-    },
-    {
-      "id": "f-catalina~express",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gitlab.com/LACMTA/gtfs_lax/-/archive/master/gtfs_lax-master.zip?path=catalina_express"
-      }
     }
   ],
   "operators": [
