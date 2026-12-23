@@ -39,7 +39,7 @@
       "id": "f-catalina~express",
       "spec": "gtfs",
       "urls": {
-        "static_current": "https://gitlab.com/LACMTA/gtfs_lax/-/archive/master/gtfs_lax-master.zip?path=catalina_express"
+        "static_current": "https://github.com/catenarytransit/catalina-express-schedule/releases/download/latest/catalina_express.zip"
       }
     }
   ],
