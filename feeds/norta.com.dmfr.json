@@ -18,25 +18,37 @@
         "type": "query_param",
         "param_name": "key",
         "info_url": "https://www.norta.com/help-and-contacts/business-information/open-transit-data-(otd)"
-      },
-      "operators": [
+      }
+    },
+    {
+      "id": "f-9vrf-neworleansrta~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://birch.catenarymaps.org/gtfs_rt?feed_id=f-9vrf-neworleansrta&feed_type=vehicle",
+        "realtime_trip_updates": "https://birch.catenarymaps.org/gtfs_rt?feed_id=f-9vrf-neworleansrta&feed_type=trip"
+      }
+    }
+  ],
+  "operators": [
+    {
+      "onestop_id": "o-9vrf-neworleansrta",
+      "name": "New Orleans Regional Transit Authority",
+      "short_name": "NORTA",
+      "website": "http://www.norta.com",
+      "associated_feeds": [
         {
-          "onestop_id": "o-9vrf-neworleansrta",
-          "name": "New Orleans Regional Transit Authority",
-          "short_name": "NORTA",
-          "website": "http://www.norta.com",
-          "associated_feeds": [
-            {
-              "gtfs_agency_id": "NORTA"
-            }
-          ],
-          "tags": {
-            "twitter_general": "NewOrleansRTA",
-            "us_ntd_id": "60032",
-            "wikidata_id": "Q2138272"
-          }
+          "feed_onestop_id": "f-9vrf-neworleansrta",
+          "gtfs_agency_id": "NORTA"
+        },
+        {
+          "feed_onestop_id": "f-9vrf-neworleansrta~rt"
         }
-      ]
+      ],
+      "tags": {
+        "twitter_general": "NewOrleansRTA",
+        "us_ntd_id": "60032",
+        "wikidata_id": "Q2138272"
+      }
     }
   ]
 }
