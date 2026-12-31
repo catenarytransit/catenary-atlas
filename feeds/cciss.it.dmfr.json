@@ -7,6 +7,13 @@
             "urls": {
                 "static_current": "https://github.com/catenarytransit/pfaedled-gtfs-actions/releases/download/latest/trenitalia_gtfs.zip"
             }
+        },
+        {
+            "id": "f-trenitalia~rt",
+            "spec": "gtfs-rt",
+            "urls": {
+                "realtime_trip_updates": "https://example.com/trenitalia"
+            }
         }
     ],
     "operators": [
@@ -27,6 +34,9 @@
                 },
                 {
                     "feed_onestop_id": "f-trenitalia~netex"
+                },
+                {
+                    "feed_onestop_id": "f-trenitalia~rt"
                 },
                 {
                     "feed_onestop_id": "f-spn-trenitalia"
