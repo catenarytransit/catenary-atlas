@@ -29,6 +29,24 @@
           ]
         }
       ]
+    },
+    {
+      "id": "f-sta~altoadige~rt",
+      "name": "südtirolmobil (real-time)",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_trip_updates": "https://gtfs.api.opendatahub.com/v1/realtime/sta-time-tables/trip-updates",
+        "realtime_vehicle_positions": "https://gtfs.api.opendatahub.com/v1/realtime/sta-time-tables/vehicle-positions",
+        "realtime_alerts": "https://gtfs.api.opendatahub.com/v1/realtime/sta-time-tables/service-alerts"
+      },
+      "license": {
+        "spdx_identifier": "CC0-1.0",
+        "url": "https://gtfs.api.opendatahub.com/v1/dataset",
+        "use_without_attribution": "yes",
+        "create_derived_product": "yes",
+        "redistribution_allowed": "yes",
+        "commercial_use_allowed": "yes"
+      }
     }
   ]
 }
