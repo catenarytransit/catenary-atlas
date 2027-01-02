@@ -1,0 +1,34 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-sta~altoadige",
+      "name": "südtirolmobil",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://gtfs.api.opendatahub.com/v1/dataset/sta-time-tables/raw"
+      },
+      "license": {
+        "spdx_identifier": "CC0-1.0",
+        "url": "https://gtfs.api.opendatahub.com/v1/dataset",
+        "use_without_attribution": "yes",
+        "create_derived_product": "yes",
+        "redistribution_allowed": "yes",
+        "commercial_use_allowed": "yes"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-sta~altoadige",
+          "name": "STA - Strutture Trasporto Alto Adige",
+          "short_name": "südtirolmobil",
+          "website": "https://www.suedtirolmobil.info/",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-sta~altoadige"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
